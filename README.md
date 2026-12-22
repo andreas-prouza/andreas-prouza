@@ -2,54 +2,59 @@
 
 ## Hi fellows 👋
 
-I am a developer and trainer specialising on IBM i and Linux.
+I'm Andreas, a developer, consultant and trainer from Austria, focused on **IBM i** and **Linux**.
+Most of my open source work is about bringing modern DevOps to IBM i: build, deploy and the tooling around it.
+
+🏅 IBM Champion 2023 – 2026 · 🎤 Speaker at COMMON Europe
+
+🌐 [prouza.at](https://prouza.at/): training, consulting & projects  
+💬 [Blog](https://github.com/andreas-prouza/blog/issues): technology discussions
 
 ---
 
-Join my [blog](https://github.com/andreas-prouza/blog/issues) for technology discussions.
+### 🚀 My projects
+
+#### [OBI: Object Builder for i (VS Code extension)](https://marketplace.visualstudio.com/items?itemName=andreas-prouza.obi)
+
+Build IBM i objects from sources you keep locally and in git.
+OBI detects what changed, rebuilds everything that depends on it in the right order and brings joblogs, spool files and compile errors back into VS Code.
+Build history, build packages, a dependency graph and tools for AI assistants are included.  
+➡️ [obi-extension](https://github.com/andreas-prouza/obi-extension) · [OBI backend](https://github.com/andreas-prouza/obi) (Python, runs on IBM i)
+
+![OBI build summary](https://github.com/andreas-prouza/obi-extension/raw/HEAD/asserts/img/ext/build-summary.png)
+
+#### [i-Releaser](https://github.com/andreas-prouza/i-releaser)
+
+Deployment workflows for IBM i.
+Define the stages of a release (build, test, production, ...) and what happens in each of them, then run them from the web app or the Web API, with a log of every step and who started it.
+Also includes parallel branches, DB deployment of large tables with minimal downtime, Jira integration and an MCP server for AI agents.
+
+![i-Releaser](https://github.com/andreas-prouza/i-releaser/raw/HEAD/docs/img/deployment.png)
+
+#### More
+
+* [ibm-i-build-obi](https://github.com/andreas-prouza/ibm-i-build-obi): use OBI without VS Code (RDi, other IDEs, scripts), with an example project
+* [ibm-i-build](https://github.com/andreas-prouza/ibm-i-build): example project with VS Code, git and GNU Make
+* [python-webapi](https://github.com/andreas-prouza/python-webapi): Python Web API with the IBM i database
+
+#### Contributions
+
+I also contribute to other IBM i projects, such as
+[Code for IBM i](https://github.com/codefori/vscode-ibmi),
+[Db2 for IBM i](https://github.com/codefori/vscode-db2i) and
+[DSPF Designer](https://github.com/Balrocj/dspf-designer).
 
 ---
 
-### My current projects
-* [OBI as vscode extension](https://marketplace.visualstudio.com/items?itemName=andreas-prouza.obi)  
-  ![img](https://github.com/andreas-prouza/obi-extension/raw/HEAD/asserts/img/ext/show-changes.png)
-* [Python WebAPI](https://github.com/andreas-prouza/python-webapi) on IBM i
-* [i-Releaser](https://github.com/andreas-prouza/i-releaser)  
-  Deployment tool for i
-  ![i-releaser](/docs/img/deployment.png)
-* [OBI (Object Builder for i)](https://github.com/andreas-prouza/obi)  
-  A Python based build tool  
-  ![overview](/docs/img/compile-overview.png)
-* [IBM i Build with OBI](https://github.com/andreas-prouza/ibm-i-build-obi)  
-  Integration of OBI into your IDE  
-  ![vscode](/docs/img/vscode-actions.png)  
-  ![RDi](/docs/img/rdi-actions.png)
+### 🎯 My focus
 
----
-
-### My focus is on:
-* DevOps
-  * Automation
-  * Connecting and interating steps (e.g.: develop --> build --> test --> deploy)
-* Database 
-  * Technologies
-  * Performance analysis
-  * Optimisation
-* ILE RPG, CL, SQL
-* ILE concept  
-  service programs, binding, ...
+* **DevOps on IBM i**: automation and connecting the steps develop → build → test → deploy
+* **Database**: Db2 for i, performance analysis and optimisation
+* **ILE RPG, CL, SQL** and the ILE concept (service programs, binding, ...)
 * Global exception handling in RPG and SQL
-* Setting up microservices on IBM i
-* WebServices (client & server)
-* TCP socket communication
-* TCP analysis  
-  up to TCP package analysis
-* SSL  
-  certificates, encryption, cypher, certificate concepts ...
-* Linux  
-  I switched totaly from Windows to Linux and love it.
-  Today this is much more easier than in the past, and you also have much more support for all the stuff around in Linux than it had the last years.
-* Python  
-  Love it 🫶
-* PHP
-* Java
+* **Open source on IBM i**: Python, PASE, microservices and web services (client & server)
+* TCP socket communication and analysis, down to the packet level
+* SSL/TLS: certificates, encryption, ciphers
+* **AI meets IBM i**: MCP servers and AI assistants for IBM i tooling
+* **Linux**: I switched completely from Windows to Linux and love it
+* **Python** 🫶, also PHP, Java and TypeScript
