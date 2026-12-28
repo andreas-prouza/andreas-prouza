@@ -31,6 +31,16 @@ Also includes parallel branches, DB deployment of large tables with minimal down
 
 ![i-Releaser](https://github.com/andreas-prouza/i-releaser/raw/HEAD/docs/img/deployment.png)
 
+#### [i-debugger (VS Code extension)](https://marketplace.visualstudio.com/items?itemName=andreas-prouza.i-debugger)
+
+Debugger for IBM i in VS Code, over the SSH connection of Code for IBM i. The IBM i Debug Service, its certificates and ports are not needed.
+Debug batch jobs, 5250 sessions, jobs waiting for an answer to a message and web services (service entry points).
+It has breakpoints with conditions, log points and watches that stop when a variable changes, and works without a local source.
+Works with ILE RPG, CL, COBOL, C, C++, embedded SQL, SQL procedures and OPM programs. *Status: preview*  
+➡️ [i-debugger](https://github.com/andreas-prouza/i-debugger)
+
+![i-debugger: a program stopped at a breakpoint](https://github.com/andreas-prouza/i-debugger/raw/HEAD/images/screenshots/debug.png)
+
 #### More
 
 * [ibm-i-build-obi](https://github.com/andreas-prouza/ibm-i-build-obi): use OBI without VS Code (RDi, other IDEs, scripts), with an example project
